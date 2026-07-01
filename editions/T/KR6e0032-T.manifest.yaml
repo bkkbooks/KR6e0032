@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0032/T/v1
+canonical_location: https://kanripo.org/bkk/KR6e0032/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說菩薩十住經
+  identifiers:
+    krp: KR6e0032
+    cbeta: T10n0284
+    cbeta_old_id: T10n0284
+    authorityid: CA0002454
+    json_key: T0284
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T10/T10n0284.xml
+    old_id: T10n0284
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0032_000-T.yaml, hash: 'sha256:00e87db9a51da5b39ba10fa3e077b09028756eaef90b72f8be7c0d55c358dc4c'}
+  - {seq: 1, filename: KR6e0032_001-T.yaml, hash: 'sha256:247266fa8367e8a56d06b7f9c5b229c1ce98f171f359c4b0184f8b2cd1d85ad5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0032_000-T.markers.yaml, hash: 'sha256:fe7367c814527066c9aafc8aa4e6a77091839a5305c0670e0b96ea83791ab460'}
+  - {seq: 1, role: markers, filename: assets/KR6e0032_001-T.markers.yaml, hash: 'sha256:4a368d215111225124bdb646548b98ad2e42606845422776daedb9d4fbf63a42'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0032_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1834
+  label: 佛說菩薩十住經一卷
+  type: juan
+  level: 1
+hash: sha256:0c49ce51607f84f2fdaa371596400281588c1708b2406a41ea30b3cae9ea9a4d
