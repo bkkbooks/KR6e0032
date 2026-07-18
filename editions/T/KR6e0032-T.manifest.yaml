@@ -22,7 +22,7 @@ assets:
   - {seq: 0, filename: KR6e0032_000-T.yaml, hash: 'sha256:00e87db9a51da5b39ba10fa3e077b09028756eaef90b72f8be7c0d55c358dc4c'}
   - {seq: 1, filename: KR6e0032_001-T.yaml, hash: 'sha256:247266fa8367e8a56d06b7f9c5b229c1ce98f171f359c4b0184f8b2cd1d85ad5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0032_000-T.markers.yaml, hash: 'sha256:fe7367c814527066c9aafc8aa4e6a77091839a5305c0670e0b96ea83791ab460'}
+  - {seq: 0, role: markers, filename: assets/KR6e0032_000-T.markers.yaml, hash: 'sha256:a497e61b2dc1707e37fee2dc1587f3acc2d6ab9f9bc8df652c46448e79514e36'}
   - {seq: 1, role: markers, filename: assets/KR6e0032_001-T.markers.yaml, hash: 'sha256:4a368d215111225124bdb646548b98ad2e42606845422776daedb9d4fbf63a42'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 佛說菩薩十住經一卷
   type: juan
   level: 1
-hash: sha256:0c49ce51607f84f2fdaa371596400281588c1708b2406a41ea30b3cae9ea9a4d
+hash: sha256:dbdfb4f359c5af34a39a3d505cfc0c74ede6a2c89c6abf94527467000f9dc0fd

@@ -36,7 +36,7 @@ assets:
   - {seq: 0, filename: KR6e0032_000.yaml, hash: 'sha256:00e87db9a51da5b39ba10fa3e077b09028756eaef90b72f8be7c0d55c358dc4c'}
   - {seq: 1, filename: KR6e0032_001.yaml, hash: 'sha256:85d6482f1b83f529043850905d2fe9988a3b3f436deaab270c9633986f4578f3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0032_000.markers.yaml, hash: 'sha256:1f299bc2a549205cbeccab9d2fb159c65ab8684620cd6082f308cca51d5efa48'}
+  - {seq: 0, role: markers, filename: assets/KR6e0032_000.markers.yaml, hash: 'sha256:3be3afe0cb62548848261fa3ed2be6f0b482db748d80fc08f71bf43b052bb04a'}
   - {seq: 1, role: markers, filename: assets/KR6e0032_001.markers.yaml, hash: 'sha256:047c1a005efb2e110fdbd7cc5ca16cd4b031b62fbddb226c46b49044fb9a28aa'}
 table_of_contents:
 - ref:
@@ -49,7 +49,7 @@ table_of_contents:
   label: 佛說菩薩十住經一卷
   type: juan
   level: 1
-hash: sha256:4b7e491597648482df3823ec9d118d202fea34e3514e17fda93ce04e55d9ae1d
+hash: sha256:c4994c30adad9ebc7e9a1da8948174d343adf2e4ad14e823d09018ba98d9d687
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
